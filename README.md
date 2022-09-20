@@ -1,4 +1,4 @@
-# CSE 109 - Systems Software - Fall 2022
+# CSE109 - Systems Software - Fall 2022
 
 # Homework 5
 
