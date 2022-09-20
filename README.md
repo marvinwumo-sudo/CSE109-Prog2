@@ -1,6 +1,8 @@
-# CSE 109 - Systems Software - Spring 2022 - Homework 4
+# CSE 109 - Systems Software - Spring 2022
 
-**Due Date: 3/7/2022 EOD**
+# Homework 5
+
+**Due Date: 9/27/2022 EOD**
 
 ## Instructions 
 
@@ -65,24 +67,12 @@ void* itemAtIndex(List* list_pointer, int index);
 
 There is a print function that is already implemented for you. This will help you inspect the list as you write the above functions.
 
-## Build Instructions
+## Code Demo and Explanation
 
-Write build instructions here. Explain to the user all the steps necessary to build this project including:
+This is the oral portion of the exam. You will record an explanation for your data scructure demonstrating its usage and showing how you implemented it. You don't have to show your face but you do have to record your voice.
 
-- What software (including versions) are needed?
-- What system architectures and operating systems are supported?
-- What commands need to be entered to build the project?
+If you didn't finish the exam in is entirety, explain how you attempted to solve it and where you got stuck. This will get you at least some points. 
 
-## Usage
+You can use Zoom to do this, [here is a link][3] to some instructions. You don't have to record your face, only your voice and the screen. Go through the answer and explain how you arrived there. Your goal with this question is to convince me you know what you are talking about, so I want you to do this without reading a script or written answer. Just go through line by line and explain what the program does. When you are done, upload your recording to your Lehigh Drive and add a link below. **IMPORTANT: Make sure you give me permission to view the file**.
 
-Write usage instructions here. Explain to the user how they can integrate your library into their project. Usage instructions might include:
-
-- What the user should `#include` into their project and where.
-- An example command of how the user might build their project to link to your library.
-- How to create a linked list using your library.
-- How to use the linked list.
-- How to clean up the linked list to avoid leaking memory.
-
-## Examples
-
-Write two examples demonstrating how to use your linked list library. These example should be complete in the sense that the user can just copy and paste them into their code and everything should work as long as they follow the build and usage instructions you gave them.
+Recording Link(s):
