@@ -69,9 +69,9 @@ There is a print function that is already implemented for you. This will help yo
 
 ## Code Demo and Explanation
 
-This is the oral portion of the exam. You will record an explanation for your data scructure demonstrating its usage and showing how you implemented it. You don't have to show your face but you do have to record your voice.
+This is the oral portion of the homework. You will record an explanation for your data scructure demonstrating its usage and showing how you implemented it. You don't have to show your face but you do have to record your voice.
 
-If you didn't finish the exam in is entirety, explain how you attempted to solve it and where you got stuck. This will get you at least some points. 
+If you didn't finish the homework in is entirety, explain how you attempted to solve it and where you got stuck. This will get you at least some points. 
 
 You can use Zoom to do this, [here is a link][3] to some instructions. You don't have to record your face, only your voice and the screen. Go through the answer and explain how you arrived there. Your goal with this question is to convince me you know what you are talking about, so I want you to do this without reading a script or written answer. Just go through line by line and explain what the program does. When you are done, upload your recording to your Lehigh Drive and add a link below. **IMPORTANT: Make sure you give me permission to view the file**.
 
