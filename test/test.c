@@ -20,9 +20,7 @@ int test(char* label, int a, int b) {
 int main() {
 
   List *lp;
-
-  void* item;
-
+  
   lp = (List *) malloc(sizeof(List));
 
   initList(lp);
