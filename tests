@@ -1,4 +1,4 @@
--- Byte Code Grammar
+-- Byte Code format
 
 -- test-file = test* | coment* ;
 -- 
@@ -6,7 +6,7 @@
 --          | remove-head | remove-tail | assert-node | assert-head
 --          | assert-tail | assert-size | end-of-test;
 -- 
--- insert-node = "N", index, value ;
+-- insert-node = "N", index, ",", value ;
 -- insert-head = "H", value ;
 -- insert-tail = "T", value ;
 -- 
@@ -14,7 +14,7 @@
 -- remove-head = "D", ;
 -- remove-tail = "C", ;
 -- 
--- assert-node = "Q", index value ;
+-- assert-node = "Q", index, ",",  value ;
 -- assert-head = "A", value ;
 -- assert-tail = "Z", value;
 -- assert-size = "S", size ;
@@ -27,44 +27,56 @@
 -- digit = "0" | "1" | ... | "9";
 -- comment = "--", ?anycharacter?;
 
--- Begin Tests ------------------------------------------------------------------------------------------
+-- For example:
 
--- Add a node to an empty linked list
+-- Test for adding a node to an empty linked list
 -- Inserts a node with a value of 5 as the head and verifies that the head, tail, and size of the linked list are all correct.
-H5AQ5AZ5AS1X
+H5A5Z5S1X
+
+-- This bytecode string should be interpreted as follows:
+
+-- H 5     -- insert 5 as the head node
+-- A 5     -- assert that the head node has a value of 5
+-- Z 5     -- assert that the tail node has a value of 5
+-- S 1     -- assert that the size of the linked list is 1
+-- X       -- end of test
+
+-- In this test, the H operation is used to insert a new node with a value of 5 as the head of the linked list. The A operation is then used to assert that the head node has a value of 5, and the Z operation is used to assert that the tail node also has a value of 5 (since there is only one node in the list). Finally, the S operation is used to assert that the size of the linked list is 1. The test ends with the X operation.
+
+-- BEGIN TESTS ------------------------------------------------------
 
 -- Add a node to the head of a non-empty linked list
 -- Inserts a node with a value of 5 as the head, then inserts a node with a value of 10 as the new head and verifies that the head, tail, and size of the linked list are all correct.
-H5HN10AQ10AZ5AS2X
+H5A5Z5S1N1,10A10Z5S2X
 
 -- Add a node to the tail of a non-empty linked list
 -- Inserts a node with a value of 10 as the tail and verifies that the head, tail, and size of the linked list are all correct.
 H5TN10AQ5AZ2X
 
--- Remove the head node from a linked list with multiple nodes:
--- Inserts three nodes with values of 5, 10, and 15 as the head, removes the head node with a value of 5, and verifies that the head, tail, and size of the linked list are all correct.
-H5HN10HN15AE0AQ10AZ15AS2X
+-- Test for removing the head node from a linked list with multiple nodes:
+-- inserts three nodes with values of 5, 10, and 15 as the head, removes the head node with a value of 5, and verifies that the head, tail, and size of the linked list are all correct.
+H5A5Z5S1N0,10A5Z10S2X
 
--- Remove the tail node from a linked list with multiple nodes:
--- Inserts three nodes with values of 5, 10, and 15 as the head, removes the tail node with a value of 15, and verifies that the head, tail, and size of the linked list are all correct.
-H5TN10TN15CE1AQ5AZ10AS2X
+-- Test for removing the tail node from a linked list with multiple nodes:
+-- inserts three nodes with values of 5, 10, and 15 as the head, removes the tail node with a value of 15, and verifies that the head, tail, and size of the linked list are all correct.
+H5A5Z5S1N1,10A10Z5S2N2,15A15Z5S3CZ10S2X
 
--- Remove a node from the middle of a linked list with multiple nodes:
--- Inserts three nodes with values of 5, 10, and 15 as the head, removes the node with a value of 10, and verifies that the head, tail, and size of the linked list are all correct.
-H5HN10HN15AE1AQ5AZ15AS2X
+-- Test for removing a node from the middle of a linked list with multiple nodes:
+-- inserts three nodes with values of 5, 10, and 15 as the head, removes the node with a value of 10, and verifies that the head, tail, and size of the linked list are all correct.
+H5A5Z5S1N1,10A10Z10S2N2,15A15Z5S2E1Z15S1X
 
--- Get the value of the head node in a linked list:
--- Inserts two nodes with values of 5 and 10 as the head, gets the value of the head node, and verifies that the output is correct.
-H5HN10AQ5AS2X
+-- Test for getting the value of the head node in a linked list:
+-- inserts two nodes with values of 5 and 10 as the head, gets the value of the head node, and verifies that the output is correct.
+H5N1,10G0A5S2X
 
--- Get the value of the tail node in a linked list:
+-- Test for getting the value of the tail node in a linked list:
 -- inserts two nodes with values of 5 and 10 as the head, gets the value of the tail node, and verifies that the output is correct.
-H5TN10AQ10AS2X
+H5N1,10G1A10X
 
--- Check if a node with a given value exists in a linked list:
--- Inserts three nodes with values of 5, 10, and 15 as the head, checks if a node with a value of 10 exists, and verifies that the output is correct.
-H5TN10TN15AQ10AS3X
+-- Test for checking if a node with a given value exists in a linked list:
+-- inserts three nodes with values of 5, 10, and 15 as the head, checks if a node with a value of 10 exists, and verifies that the output is correct.
+H5N1,10N2,15R1A1S2X
 
 -- Test for removing the last node in a linked list:
--- Inserts a node with a value of 5 as the head and removes it, verifying that the head, tail, and size of the linked list are all correct. This edge case tests what happens when the linked list becomes empty after removing the last node.
-H5AE0AS0X
+-- inserts a node with a value of 5 as the head and removes it, verifying that the head, tail, and size of the linked list are all correct. This edge case tests what happens when the linked list becomes empty after removing the last node.
+H5N1,10N2,15R1A1S2X
