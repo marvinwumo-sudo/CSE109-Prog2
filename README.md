@@ -2,7 +2,7 @@
 
 # Program 2 - Implementing and Evaluating Data Structure in C
 
-**Due Date: 4/2/2023 EOD**
+**⏰ Due Date: 4/2/2023 EOD**
 
 ## Instructions 
 
@@ -91,26 +91,34 @@ Your program should:
 - Verify that the output of the linked list operation matches the expected output.
 - Print the test results to the console. Indicate whether the tests all pass, and if not, which ones failed.
 
+📝 Note: The tests file includes 10 example tests, but your program will be tested against more that are not included in the assignment.
+
+### Additional Tests
+
+Write 5 additional tests, and include them in the `tests` file with the others. As with the included tests, your tests should have a desscription, an explanation of what it does, and the test itself on its own line.
+
 ## Code Demo and Explanation
 
-This is the oral portion of the homework. You will record an explanation for your data scructure demonstrating its usage and showing how you implemented it. You don't have to show your face but you do have to record your voice. You should be sure to cover the following points in your discussion:
+This is the oral portion of the homework. You will record an explanation for your data scructure which demonstrates its usage and implementation. You don't have to show your face but you do have to record your voice (accomodations are available upon request). You should be sure to cover the following points in your discussion:
 
-- Purpose and functionality of the program: Explain what the program does and how it works.
+- **Purpose and functionality of the program:** Explain what the program does and how it works.
 
-- Input and output: Discuss the format of the test file and the expected output for each test. Explain how the program reads in the test file and generates the output.
+- **Input and output:** Discuss the format of the test file and the expected output for each test. Explain how the program reads in the test file and generates the output.
 
-- Data structures: Explain how the linked list data structure is implemented and how it is modified by the byte code commands.
+- **Data structures:** Explain how the linked list data structure is implemented and how it is modified by the byte code commands.
 
-- Parsing: Discuss how the program parses the byte code commands and extracts the necessary parameters.
+- **Parsing:** Discuss how the program parses the byte code commands and extracts the necessary parameters.
 
-- Interpreting: Explain how the program interprets the byte code commands and executes the corresponding linked list operations.
+- **Interpreting:** Explain how the program interprets the byte code commands and executes the corresponding linked list operations.
 
-- Testing: Discuss the importance of testing and how the byte code format allows for easy and repeatable testing of the linked list data structure.
+- **Testing: Discuss the importance of testing and how the byte code format allows for easy and repeatable testing of the linked list data structure.
 
-- Code organization and style: Explain how their code is organized and structured, and should discuss any design decisions they made. They should also discuss their coding style and any coding conventions they followed.
+- **Code organization and style:** Explain how their code is organized and structured, and should discuss any design decisions they made. They should also discuss their coding style and any coding conventions they followed.
 
 If you didn't finish the homework in is entirety, explain how you attempted to solve it and where you got stuck. This will get you at least some points. 
 
-You can use Zoom to do this, [here is a link][3] to some instructions. You don't have to record your face, only your voice and the screen. Go through the answer and explain how you arrived there. Your goal with this question is to convince me you know what you are talking about, so I want you to do this without reading a script or written answer. Just go through line by line and explain what the program does. When you are done, upload your recording to your Lehigh Drive and add a link below. **IMPORTANT: Make sure you give me permission to view the file**.
+You can use Zoom to do this, [here is a link][3] to some instructions. You don't have to record your face, only your voice and the screen. Go through the answer and explain how you arrived there. Your goal with this question is to convince me you know what you are talking about, so I want you to do this without reading a script or written answer. Just go through line by line and explain what the program does. When you are done, upload your recording to your Lehigh Drive and add a link below. 
+
+**💥IMPORTANT: Make sure you give blanket permission to the link holder to view the file**
 
 Recording Link(s):
