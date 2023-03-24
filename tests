@@ -16,7 +16,7 @@
 -- End of test = "X"
 -- Byte-Code = ""
 
--- Test for adding a node to an empty linked list
+-- Add a node to an empty linked list
 -- Inserts a node with a value of 5 as the head and verifies that the head, tail, and size of the linked list are all correct.
 H5AQ5AZ5AS1X
 
@@ -28,27 +28,27 @@ H5HN10AQ10AZ5AS2X
 -- Inserts a node with a value of 10 as the tail and verifies that the head, tail, and size of the linked list are all correct.
 H5TN10AQ5AZ2X
 
--- Test for removing the head node from a linked list with multiple nodes:
+-- Remove the head node from a linked list with multiple nodes:
 -- inserts three nodes with values of 5, 10, and 15 as the head, removes the head node with a value of 5, and verifies that the head, tail, and size of the linked list are all correct.
 H5HN10HN15AE0AQ10AZ15AS2X
 
--- Test for removing the tail node from a linked list with multiple nodes:
+-- Remove the tail node from a linked list with multiple nodes:
 -- inserts three nodes with values of 5, 10, and 15 as the head, removes the tail node with a value of 15, and verifies that the head, tail, and size of the linked list are all correct.
 H5TN10TN15CE1AQ5AZ10AS2X
 
--- Test for removing a node from the middle of a linked list with multiple nodes:
+-- Remove a node from the middle of a linked list with multiple nodes:
 -- inserts three nodes with values of 5, 10, and 15 as the head, removes the node with a value of 10, and verifies that the head, tail, and size of the linked list are all correct.
 H5HN10HN15AE1AQ5AZ15AS2X
 
--- Test for getting the value of the head node in a linked list:
+-- Get the value of the head node in a linked list:
 -- inserts two nodes with values of 5 and 10 as the head, gets the value of the head node, and verifies that the output is correct.
 H5HN10AQ5AS2X
 
--- Test for getting the value of the tail node in a linked list:
+-- Get the value of the tail node in a linked list:
 -- inserts two nodes with values of 5 and 10 as the head, gets the value of the tail node, and verifies that the output is correct.
 H5TN10AQ10AS2X
 
--- Test for checking if a node with a given value exists in a linked list:
+-- Check if a node with a given value exists in a linked list:
 -- inserts three nodes with values of 5, 10, and 15 as the head, checks if a node with a value of 10 exists, and verifies that the output is correct.
 H5TN10TN15AQ10AS3X
 
