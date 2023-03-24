@@ -63,6 +63,9 @@ void* removeAtIndex(List* list_pointer, int index);
 
 // Return the pointer stored in the Node at the specified index. On failure return a NULL pointer. 
 void* itemAtIndex(List* list_pointer, int index);
+
+// Return true is a given item exists in the list, false otherwise.
+bool contains(List* list_pointer, void* item);
 ```
 
 There is a print function that is already implemented for you. This will help you inspect the list as you write the above functions.
