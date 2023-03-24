@@ -1,6 +1,6 @@
 # CSE109 - Systems Software - Fall 2022
 
-# Program 2
+# Program 2 - Implementing a Datastructure in C
 
 **Due Date: 4/2/2023 EOD**
 
