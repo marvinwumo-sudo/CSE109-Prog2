@@ -38,5 +38,14 @@ void* removeAtIndex(List* list_pointer, int index);
 // Return item at index
 void* itemAtIndex(List* list_pointer, int index);
 
+// Return true if the list contains the given item at least once, false otherwise.
+bool contains(List* list_pointer, void* item);
+
+// Returns the size of the list, measured in nodes.
+int size(List* list_pointer);
+
 // Print List
 void printList(List* list_pointer);
+
+
+
