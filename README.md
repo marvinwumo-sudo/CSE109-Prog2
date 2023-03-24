@@ -1,4 +1,4 @@
-# CSE109 - Systems Software - Fall 2022
+# CSE109 - Systems Software - Spring 2023
 
 # Program 2 - Implementing and Evaluating Data Structure in C
 
