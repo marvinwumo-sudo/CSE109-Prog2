@@ -129,7 +129,9 @@ Recording Link(s):
 
 Some things to take into consideration when writing your assignment:
 
-- At the very least, make sure your code compiles.
+- Start this project the day it's assigned. Use all the time allocated and don't create a situation where you are starting the project right before it is due.
+
+- At the very least, make sure your code compiles before you submit it.
 
 - Use meaningful function and variable names. This will make the code easier to read and understand, and will also make it easier to maintain in the future.
 
