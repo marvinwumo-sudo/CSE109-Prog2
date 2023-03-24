@@ -1,8 +1,8 @@
 # CSE109 - Systems Software - Fall 2022
 
-# Homework 5
+# Program 2 - Implementing a Datastructure in C
 
-**Due Date: 9/27/2022 EOD**
+**Due Date: 4/2/2023 EOD**
 
 ## Instructions 
 
@@ -63,12 +63,27 @@ void* removeAtIndex(List* list_pointer, int index);
 
 // Return the pointer stored in the Node at the specified index. On failure return a NULL pointer. 
 void* itemAtIndex(List* list_pointer, int index);
-
-// Return true if the list contains the given item at least once, false otherwise.
-bool contains(List* list_pointer, void* item);
 ```
 
 There is a print function that is already implemented for you. This will help you inspect the list as you write the above functions.
+
+## Evaluation
+
+For this part of the assignment, you will evaluate your linked list implementation to verify that it's working correctly. To do this, you will write a program that reads in a test file containing byte code strings that test the functionality of your linked list data structure. The test code is found in the file named "tests", found in the root directory of this assignment respository.
+
+Byte code is a low-level representation of code that can be executed by a virtual machine or interpreter. In this case, the byte code is a series of commands that specify how to modify, query, and assert the state of the linked list data structure. You can find a grammar for the byte code in the test file itself.
+
+Your program will serve as an interpreter for this byte code, executing each command in turn and verifying that the output matches the expected result. The interpreter will provide a way to test the linked list in a controlled and repeatable way, allowing you to catch bugs and edge cases that may not be apparent during manual testing.
+
+Your program should:
+
+- Read in the test file from disk.
+- Parse the test file to extract the byte code for each test.
+- Create a linked list data structure.
+- Iterate through each byte code string in the test file.
+- For each byte code string, execute the corresponding linked list operation (insert node, remove node, get value, etc.).
+- Verify that the output of the linked list operation matches the expected output.
+- Print the test results to the console. Indicate whether the tests all pass, and if not, which ones failed.
 
 ## Code Demo and Explanation
 
