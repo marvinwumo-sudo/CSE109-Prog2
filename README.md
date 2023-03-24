@@ -51,7 +51,7 @@ int insertAtHead(List* list_pointer, void* item);
 // the length of the list, the program should crash. On success return 0. On failure, return 1.
 int insertAtIndex(List* list_pointer, int index, void* item);
 
-// Remove Node from the end of list and return the void pointer it contains. The preceeding Node should
+// Remove Node from the end of list and return the void pointer it contains. The preceding Node should
 // point to NULL after this operation. On failure return a NULL pointer.
 void* removeTail(List* list_pointer);
 
@@ -80,7 +80,7 @@ There is a print function that is already implemented for you. This will help yo
 
 ## Evaluation
 
-For this part of the assignment, you will evaluate your linked list implementation to verify that it's working correctly. To do this, you will write a program that reads in a test file containing byte code strings that test the functionality of your linked list data structure. The test code is found in the file named "tests", found in the root directory of this assignment respository.
+For this part of the assignment, you will evaluate your linked list implementation to verify that it's working correctly. To do this, you will write a program that reads in a test file containing byte code strings that test the functionality of your linked list data structure. The test code is found in the file named "tests", found in the root directory of this assignment repository.
 
 Byte code is a low-level representation of code that can be executed by a virtual machine or interpreter. In this case, the byte code is a series of commands that specify how to modify, query, and assert the state of the linked list data structure. You can find a grammar for the byte code in the test file itself.
 
@@ -100,11 +100,11 @@ Your program should:
 
 ### Additional Tests
 
-Write 5 additional tests, and include them in the `tests` file with the others. As with the included tests, your tests should have a desscription, an explanation of what it does, and the test itself on its own line.
+Write 5 additional tests, and include them in the `tests` file with the others. As with the included tests, your tests should have a description, an explanation of what it does, and the test itself on its own line.
 
 ## Code Demo and Explanation
 
-This is the oral portion of the homework. You will record an explanation for your data scructure which demonstrates its usage and implementation. You don't have to show your face but you do have to record your voice (accomodations are available upon request). You should be sure to cover the following points in your discussion:
+This is the oral portion of the homework. You will record an explanation for your data structure which demonstrates its usage and implementation. You don't have to show your face but you do have to record your voice (accommodations are available upon request). You should be sure to cover the following points in your discussion:
 
 - **Purpose and functionality of the program:** Explain what the program does and how it works.
 
@@ -134,7 +134,7 @@ Some things to take into consideration when writing your assignment:
 
 - Start this project the day it's assigned. Use all the time allocated and don't create a situation where you are starting the project right before it is due.
 
-- At the very least, make sure your code compiles before you submit it.
+- At the very least, make sure your code compiles (on the Sunlab machines) before you submit it.
 
 - Use meaningful function and variable names. This will make the code easier to read and understand, and will also make it easier to maintain in the future.
 
@@ -147,5 +147,3 @@ Some things to take into consideration when writing your assignment:
 - Using the right data type can make your program more efficient and less error-prone. For example, use integers when working with whole numbers, and use floating-point numbers when working with decimal numbers. With systems software especially, we want to pay attention to this component of sofware design.
 
 - Test your code: Before releasing your code, make sure to test it thoroughly. Try to anticipate how users will use your program and test it under different conditions to make sure it works as expected.
-
-
