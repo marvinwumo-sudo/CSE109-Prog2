@@ -111,7 +111,7 @@ This is the oral portion of the homework. You will record an explanation for you
 
 - **Interpreting:** Explain how the program interprets the byte code commands and executes the corresponding linked list operations.
 
-- **Testing: Discuss the importance of testing and how the byte code format allows for easy and repeatable testing of the linked list data structure.
+- **Testing:** Discuss the importance of testing and how the byte code format allows for easy and repeatable testing of the linked list data structure.
 
 - **Code organization and style:** Explain how their code is organized and structured, and should discuss any design decisions they made. They should also discuss their coding style and any coding conventions they followed.
 
