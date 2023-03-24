@@ -1,6 +1,6 @@
 # CSE109 - Systems Software - Spring 2023
 
-# Program 2 - Implementing and Evaluating Data Structure in C
+# Program 2 - Implementing and Evaluating a Data Structure in C
 
 **⏰ Due Date: 4/2/2023 EOD**
 
