@@ -1,20 +1,33 @@
--- Byte Code format
+-- Byte Code Grammar
 
--- Comment = "--", {alphanumeric-chars};
--- Ix = 0 .. List_Size
--- Val = 0 .. INTMAX
--- Insert Node = "N", Ix, Val;
--- Insert Head = "H", Val;
--- Insert Tail = "T", Val;
--- Assert Node = "Q", Val;
--- Assert Head = "A", Val; 
--- Assert Tail = "Z", Val;
--- Assert Size = "S", Val;
--- Remove Node = "E", Ix;
--- Remove Head = "D"
--- Remove Tail = "C"
--- End of test = "X"
--- Byte-Code = ""
+-- test-file = test* | coment* ;
+-- 
+-- test = insert-node | insert-head | insert-tail | remove-node
+--          | remove-head | remove-tail | assert-node | assert-head
+--          | assert-tail | assert-size | end-of-test;
+-- 
+-- insert-node = "N", index, value ;
+-- insert-head = "H", value ;
+-- insert-tail = "T", value ;
+-- 
+-- remove-node = "E", index ;
+-- remove-head = "D", ;
+-- remove-tail = "C", ;
+-- 
+-- assert-node = "Q", index value ;
+-- assert-head = "A", value ;
+-- assert-tail = "Z", value;
+-- assert-size = "S", size ;
+-- 
+-- end-of-test = "X";
+-- 
+-- index = digit+;
+-- value = "-"? digit+;
+-- size = digit+;
+-- digit = "0" | "1" | ... | "9";
+-- comment = "--", ?anycharacter?;
+
+-- Begin Tests ------------------------------------------------------------------------------------------
 
 -- Add a node to an empty linked list
 -- Inserts a node with a value of 5 as the head and verifies that the head, tail, and size of the linked list are all correct.
