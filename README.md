@@ -73,6 +73,8 @@ int size(List* list_pointer);
 
 There is a print function that is already implemented for you. This will help you inspect the list as you write the above functions.
 
+🤔 Hint: Feel free to implement any helper functions you need beyond the required functions.
+
 ## Evaluation
 
 For this part of the assignment, you will evaluate your linked list implementation to verify that it's working correctly. To do this, you will write a program that reads in a test file containing byte code strings that test the functionality of your linked list data structure. The test code is found in the file named "tests", found in the root directory of this assignment respository.
@@ -122,3 +124,23 @@ You can use Zoom to do this, [here is a link][3] to some instructions. You don't
 **💥IMPORTANT: Make sure you give blanket permission to the link holder to view the file**
 
 Recording Link(s):
+
+## Tips For Success 
+
+Some things to take into consideration when writing your assignment:
+
+- At the very least, make sure your code compiles.
+
+- Use meaningful function and variable names. This will make the code easier to read and understand, and will also make it easier to maintain in the future.
+
+- Adding comments to the code can help the graders understand what your code is doing, which can help them assign partial points to incorrect solutions.
+
+- Always check for errors when reading input, opening files, or allocating memory. This will help prevent crashes and other unexpected behavior.
+
+- Free resources like file handles, socket handles, heap memory, etc. as soon as they are not needed anymore to avoid resource leaks.
+
+- Using the right data type can make your program more efficient and less error-prone. For example, use integers when working with whole numbers, and use floating-point numbers when working with decimal numbers. With systems software especially, we want to pay attention to this component of sofware design.
+
+- Test your code: Before releasing your code, make sure to test it thoroughly. Try to anticipate how users will use your program and test it under different conditions to make sure it works as expected.
+
+
