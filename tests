@@ -30,7 +30,7 @@
 
 -- For example:
 
--- Add a node to an empty linked list
+-- Test 1 - Add a node to an empty linked list
 -- Inserts a node with a value of 5 as the head and verifies that the head, tail, and size of the linked list are all correct.
 H5A5Z5S1X
 
@@ -46,40 +46,38 @@ H5A5Z5S1X
 
 -- BEGIN TESTS ------------------------------------------------------
 
--- Add a node to the head of a non-empty linked list
+-- Test 2 - Add a node to the head of a non-empty linked list
 -- Inserts a node with a value of 5 as the head, then inserts a node with a value of 10 as the new head and verifies that the head, tail, and size of the linked list are all correct.
-H5A5Z5S1N0,10A10Z5S2X
+H5T10A5Q0,5A5Z10S3X
 
--- Add a node to the tail of a non-empty linked list
+-- Test 3 - Add a node to the tail of a non-empty linked list
 -- Inserts a node with a value of 10 as the tail and verifies that the head, tail, and size of the linked list are all correct.
-H5T10A5Q0,5A5Z10S2X
+H5H10H15CA5T10S3X
 
--- Removes the head node from a linked list with multiple nodes:
--- Inserts three nodes with values of 5, 10, and 15 as the head, removes the head node with a value of 5, and verifies that the head, tail, and size of the linked list are all correct.
-H5H10H15DA10T15S2X
+-- Test 4 - Removes the tail node from a linked list with multiple nodes:
+-- Inserts three nodes with values of 5, 10, and 15 as the head, removes the head node with a value of 15, and verifies that the head, tail, and size of the linked list are all correct.
+H5H10H15CA15T10S2X
 
--- Removes the tail node from a linked list with multiple nodes:
+-- Test 5 - Removes the tail node from a linked list with multiple nodes:
 -- Inserts three nodes with values of 5, 10, and 15 as the head, removes the tail node with a value of 15, and verifies that the head, tail, and size of the linked list are all correct.
-H5H10H15CA5T10S2X
+H5H10H15E1A15Z15S2X 
 
-
--- Removes a node from the middle of a linked list with multiple nodes:
+-- Test 6 - Removes a node from the middle of a linked list with multiple nodes:
 -- Inserts three nodes with values of 5, 10, and 15 as the head, removes the node with a value of 10, and verifies that the head, tail, and size of the linked list are all correct.
-H5H10H15E1A5Z15S2X
+H5H10A10S2X
 
--- getting the value of the head node in a linked list:
+-- Test 7 - getting the value of the head node in a linked list:
 -- Inserts two nodes with values of 5 and 10 as the head, gets the value of the head node, and verifies that the head, tail, and size of the linked list are all correct.
-H5H10A5S1X
+H5H10Z5A10S2X
 
-
--- Getting the value of the tail node in a linked list:
+-- Test 8 - Getting the value of the tail node in a linked list:
 -- Inserts two nodes with values of 5 and 10 as the head, gets the value of the tail node, and verifies that the head, tail, and size of the linked list are all correct.
 H5H10Z10A5S2X
 
--- Check if a node with a given value exists in a linked list:
+-- Test 9 - Check if a node with a given value exists in a linked list:
 -- Inserts three nodes with values of 5, 10, and 15 as the head, checks if a node with a value of 10 exists, and verifies the head, tail, and size of the linked list are all correct.
 H5H10H15W10S3X
 
--- Remove the last node in a linked list:
+-- Test 10 - Remove the last node in a linked list:
 -- Inserts a node with a value of 5 as the head and removes it, verifying that the head, tail, and size of the linked list are all correct. This edge case tests what happens when the linked list becomes empty after removing the last node.
 H5H10CZ10S1X
