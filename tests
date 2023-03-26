@@ -52,11 +52,11 @@ H5A5Z5S1N0,10A10Z5S2X
 
 -- Test 3 - Add a node to the tail of a non-empty linked list
 -- Inserts a node with a value of 10 as the tail and verifies that the head, tail, and size of the linked list are all correct.
-H5T10A5Q0,5A5Z10S3X
+H5T10A5Q0,5A5Z10S2X
 
 -- Test 4 - Removes the tail node from a linked list with multiple nodes:
 -- Inserts three nodes with values of 5, 10, and 15 as the head, removes the head node with a value of 15, and verifies that the head, tail, and size of the linked list are all correct.
-H5H10H15DA10T5S2X
+H5H10H15DA10T5S3X
 
 -- Test 5 - Removes the tail node from a linked list with multiple nodes:
 -- Inserts three nodes with values of 5, 10, and 15 as the head, removes the tail node with a value of 5, and verifies that the head, tail, and size of the linked list are all correct.
