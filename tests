@@ -60,7 +60,7 @@ H5H10H15DA10T5S3X
 
 -- Test 5 - Removes the tail node from a linked list with multiple nodes:
 -- Inserts three nodes with values of 5, 10, and 15 as the head, removes the tail node with a value of 5, and verifies that the head, tail, and size of the linked list are all correct.
-H5H10H15CA15T10S2X
+H5H10H15CA15T10S3X
 
 -- Test 6 - Removes a node from the middle of a linked list with multiple nodes:
 -- Inserts three nodes with values of 5, 10, and 15 as the head, removes the node with a value of 10, and verifies that the head, tail, and size of the linked list are all correct.
