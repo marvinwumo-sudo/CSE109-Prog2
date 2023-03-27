@@ -12,7 +12,11 @@ typedef struct {
 }List;
 
 // Initialize an empty list
-void initList(List* list_pointer);
+void initList(List* list_pointer){
+	list_pointer->head=NULL;
+	list_pointer->tail=NULL;
+
+}
 
 // Create node containing item, return reference of it.
 Node* createNode(void* item);
