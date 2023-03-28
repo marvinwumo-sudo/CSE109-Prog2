@@ -107,7 +107,30 @@ int insertAtIndex(List* list_pointer, int index, void* item){
 }
 
 // Remove item from the end of list and return a reference to it
-void* removeTail(List* list_pointer);
+void* removeTail(List* list_pointer){
+	if(list_pointer->tail==NULL){
+		return NULL;
+	}
+	Node* currentNode = list_pointer->head;
+	Node* previousNode = NULL;
+	while(currentNode->next!=NULL){
+		previousNode = currentNode;
+		currentNode = currentNode->next;
+	}
+	void* item = currentNode->item;
+	if(previousNode==NULL){
+		list_pointer->head=NULL;
+		list_pointer->tail=NULL;
+	}else{
+		previousNode->next=NULL;
+		list_pointer->tail=previousNode;
+		
+
+	}
+	free(currentNode);
+	return item;
+
+}
 
 // Remove item from start of list and return a reference to it
 void* removeHead(List* list_pointer);
