@@ -133,7 +133,21 @@ void* removeTail(List* list_pointer){
 }
 
 // Remove item from start of list and return a reference to it
-void* removeHead(List* list_pointer);
+void* removeHead(List* list_pointer){
+	if(list_pointer->head==NULL){
+		return NULL;
+	}
+	Node* currentNode = list_pointer->head;
+	void* item = currentNode->item;
+	list_pointer->head = currentNode->next;
+	if(list_pointer->head == NULL){
+		list_pointer->tail = NULL;
+	}
+	free(currentNode);
+	return item;
+
+	
+}
 
 // Insert item at a specified index and return a reference to it
 void* removeAtIndex(List* list_pointer, int index);
