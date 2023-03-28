@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <stdbool.h>
 
 typedef struct {
 	void* item;
@@ -215,7 +216,17 @@ void* itemAtIndex(List* list_pointer, int index){
 }
 
 // Return true if the list contains the given item at least once, false otherwise.
-bool contains(List* list_pointer, void* item);
+bool contains(List* list_pointer, void* item){
+	Node* currentNode = list_pointer->head;
+	while(currentNode!=NULL){
+		if(currentNode->item == item){
+			return true;
+		}
+		currentNode = currentNode->next;
+	}
+	return false;
+
+}
 
 // Returns the size of the list, measured in nodes.
 int size(List* list_pointer);
