@@ -189,7 +189,30 @@ void* removeAtIndex(List* list_pointer, int index){
 }
 
 // Return item at index
-void* itemAtIndex(List* list_pointer, int index);
+void* itemAtIndex(List* list_pointer, int index){
+	if(index<0){
+		return NULL;
+	}
+	Node* currentNode = list_pointer->head;
+	int i=0;
+	
+	while(i<index){
+		if (currentNode == NULL) {
+            return NULL;
+    }
+		
+		
+		currentNode = currentNode->next;
+		i++;
+
+	}
+	if (currentNode == NULL) {
+            return NULL;
+    }
+	
+	return currentNode->item;
+
+}
 
 // Return true if the list contains the given item at least once, false otherwise.
 bool contains(List* list_pointer, void* item);
