@@ -229,7 +229,16 @@ bool contains(List* list_pointer, void* item){
 }
 
 // Returns the size of the list, measured in nodes.
-int size(List* list_pointer);
+int size(List* list_pointer){
+	int size = 0;
+	Node* currentNode = list_pointer->head;
+	while(currentNode!=NULL){
+		size++;
+		currentNode = currentNode->next;
+	}
+	return size;
+
+}
 
 // Print List
 void printList(List* list_pointer);
