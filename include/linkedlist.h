@@ -150,7 +150,43 @@ void* removeHead(List* list_pointer){
 }
 
 // Insert item at a specified index and return a reference to it
-void* removeAtIndex(List* list_pointer, int index);
+void* removeAtIndex(List* list_pointer, int index){
+	if(index<0){
+		return NULL;
+	}
+	if (index==0){
+		
+		return RemoveHead(list_pointer);
+	}
+	Node* currentNode = list_pointer->head;
+	
+	Node* previousNode = NULL;
+	int i=0;
+	
+	while(i<index){
+		if (currentNode == NULL) {
+            return NULL;
+    }
+		
+		previousNode = currentNode;
+		currentNode = currentNode->next;
+		i++;
+
+	}
+	if (currentNode == NULL) {
+            return NULL;
+    }
+	
+	previousNode->next=currentNode->next;
+	void* item = currentNode->item;
+	if(list_pointer->tail == currentNode){
+		list_pointer->tail = previousNode;
+	}
+	free(currentNode);
+	
+    return item;
+	
+}
 
 // Return item at index
 void* itemAtIndex(List* list_pointer, int index);
