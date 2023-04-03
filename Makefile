@@ -7,7 +7,7 @@ all: main
 	mv main build/bin
 
 main: main.o liblinkedlist.a
-	gcc main.o -o main -llinkedlist -L.
+	gcc main.o -o main -llinkedlist -L. -g -Wall -Wextra -Wwrite-strings 
 
 test: test.o liblinkedlist.a
 	mkdir -p build/bin
@@ -29,3 +29,4 @@ liblinkedlist.a: src/lib.c
 
 clean:
 	rm -rf build
+	

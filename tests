@@ -81,3 +81,24 @@ H5H10H15W10S3X
 -- Test 10 - Remove the last node in a linked list:
 -- Inserts a node with a value of 5 as the head and removes it, verifying that the head, tail, and size of the linked list are all correct. This edge case tests what happens when the linked list becomes empty after removing the last node.
 H5H10CZ10S1X
+
+
+--Test 11 - Rmove the head node in a linked list:
+-- Inserts a node with a value of 5 as the head, Inserts a node with a value of 6 as the head,Inserts a node with a value of 7 as the head. Remove the haed node. Assert the head node is 6 and then tail node is 5.
+H5H6H7DA6Z5X
+
+--Test 12
+-- Inserts a node with a value of 10 as the head. Inserts a node with a value of 6 as the tail, Inserts a node with a value of 8 as the tail. Verify the head node and the node at 1 are all correct.
+H10T6T8A10Q1,6X
+
+--Test 13
+-- Inserts three nodes with values of 10, 15, and 15 as the head, verrify the linked list contain 5 and the size is 3.
+H10H15H5W5S3X
+
+--Test 14 
+-- Inserts three nodes with values of 5, 10, and 15 as the head,verify thge head is 15; remove tail and head, verify the new size is 1
+H5H10H15A15CDS1X
+
+--Test 15
+--Inserts three nodes with values of 2, 4, and 6 as the head. Insert a node with value 8 as a tail. Remvoe the node at index 1 and verify the new node at index 1 has value 2;
+H2H4H6T8E1Q1,2XX

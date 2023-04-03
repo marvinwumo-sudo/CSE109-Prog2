@@ -16,7 +16,7 @@ void printList(List* list) {
 
 	printf("\nList: \n\n\t"); 
 	while(node != NULL) {
-		printf("[ %x ]", node->item);
+		printf("[ %c ]", *(char *)(node->item));
 
 		// Move to the next node
 		node = (Node*) node->next;
