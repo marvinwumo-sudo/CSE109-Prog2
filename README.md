@@ -126,7 +126,7 @@ You can use Zoom to do this, [here is a link](https://support.zoom.us/hc/en-us/a
 
 **💥IMPORTANT: Make sure you give blanket permission to the link holder to view the file**
 
-Paste Recording Link(s) Here:
+Paste Recording Link(s) Here: https://drive.google.com/file/d/1J0SLBOKcU0V6gndd5JlgMs2OcDGgakF1/view?usp=share_link
 
 ## Tips For Success 
 
